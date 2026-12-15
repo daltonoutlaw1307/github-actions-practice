@@ -1,0 +1,17 @@
+
+name: My First Workflow
+
+on:
+  workflow_dispatch:
+
+env:
+  GREETING: Hello
+  STUDENT: Dalton
+
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Display greeting
+        run: echo "$GREETING $STUDENT!"
